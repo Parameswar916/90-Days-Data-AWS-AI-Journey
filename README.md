@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # 🚀 90-Day Journey: Data Analytics | AWS Cloud | AI
 
 **Building practical skills in data analytics, cloud technologies, and AI through structured learning and hands-on projects.**
@@ -98,5 +97,5 @@ This repository will continue evolving as I complete new learning milestones and
 
 ⭐ Feel free to explore my progress and projects.
 
-**Connect:** [LinkedIn](ADD_YOUR_LINKEDIN_PROFILE_URL_HERE)
+**Connect:** [LinkedIn](www.linkedin.com/in/parameswar916)
 ::
