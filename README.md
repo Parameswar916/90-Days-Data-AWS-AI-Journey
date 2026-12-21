@@ -71,9 +71,9 @@ My focus is on understanding business problems, working with data, developing pr
 
 All completed learning activities, practical exercises, and progress updates are organized in the **Daily-Progress** folder.
 
-- Day 01 – Data Analytics Fundamentals
-- Day 02 – Data Cleaning & Data Quality
-- Day 03 – Data Analysis & Business Insights
+- [Day 01 – Data Analytics Fundamentals](Daily-Progress/Day-01.md)
+- [Day 02 – Data Cleaning & Data Quality](Daily-Progress/Day-02.md)
+- [Day 03 – Data Analysis & Business Insights](Daily-Progress/Day-03.md)
 
 ## 🎯 My Learning Philosophy
 
@@ -97,5 +97,4 @@ This repository will continue evolving as I complete new learning milestones and
 
 ⭐ Feel free to explore my progress and projects.
 
-**Connect:** [LinkedIn](www.linkedin.com/in/parameswar916)
-::
+**Connect:** [LinkedIn](https://www.linkedin.com/in/parameswar916)
